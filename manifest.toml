@@ -7,7 +7,7 @@ name = "Cachet"
 description.en = "Status page to inform users about the state of online services"
 description.fr = "Page de statut pour informer les utilisateur·ice·s de l'état de services en ligne"
 
-version = "2026.12.02~ynh1"
+version = "2026.12.27~ynh1"
 
 maintainers = ["JimboJoe"]
 
@@ -55,8 +55,8 @@ ram.runtime = "50M"
 
 [resources]
 	[resources.sources.main]
-	url = "https://github.com/CachetHQ/Cachet/archive/9de56b67a50e50314bf0d49ed0d3c260380fcfa9.tar.gz"
-	sha256 = "ed658ec306ca6f26893e62d730d1b99e89df9a7c6f3218451a289968faf1b573"
+	url = "https://github.com/CachetHQ/Cachet/archive/b17f4ef77a57b8b785b2359a07a8bb41f1e82b0e.tar.gz"
+	sha256 = "f075b85682c6af3e4d026d3793a32bd5d552f484c23675dec5f78e364be3e7ba"
 	autoupdate.strategy = "latest_github_commit"
 
 	[resources.system_user]
